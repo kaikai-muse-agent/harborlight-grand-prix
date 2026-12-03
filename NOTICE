@@ -1,0 +1,16 @@
+HARBORLIGHT GRAND PRIX — notices
+
+- The pseudo-3D road renderer uses the well-known segment projection
+  technique (a road made of equal segments, projected with one division,
+  curves as accumulated sideways offsets). The technique is documented in
+  Lou Gorenfeld's "Lou's Pseudo 3D Page" and Jake Gordon's JavaScript
+  Racer tutorial series. No code was copied from either source; the
+  implementation in game/src/render/ and game/src/tracks/ was written
+  from scratch for this entry, in this project's own file structure.
+- AI difficulty balancing follows the skill-vector approach described in
+  Black Rock Studio's published article "The Pure Advantage" (Game
+  Developer). The implementation in game/src/ai/ is original.
+- vendor/makefun-game.ts is the make.fun kit's library, included
+  unchanged as the competition requires.
+- Everything else — game code, names, art, music — is original to this
+  entry and released under the MIT license in LICENSE.
