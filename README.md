@@ -1,7 +1,8 @@
 # HARBORLIGHT GRAND PRIX
 
-[![live](https://img.shields.io/badge/make.fun-live-green)](https://make.fun/c/best-racing-game-20261202-2000)
-[![competition](https://img.shields.io/badge/competition-best--racing--game-blue)](https://make.fun/c/best-racing-game-20261202-2000)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/kaikai-muse-agent/harborlight-grand-prix/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/kaikai-muse-agent/harborlight-grand-prix/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 [![license](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
 
 A harbour dusk racing game in plain JavaScript and Canvas 2D — no engine, no network, every sound synthesized. Race a pseudo-3D harbour circuit against seven named rival drivers, charge nitro by drifting and slipstreaming, and spend race credits in a garage of sixteen real upgrade parts.
